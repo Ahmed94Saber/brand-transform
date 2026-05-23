@@ -1,0 +1,192 @@
+[
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "yearFounded": 1982,
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000,
+    "updatedAt": "2026-05-22T21:35:15.221Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "yearFounded": 1970,
+    "yearCreated": 1970,
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-22T21:35:15.233Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "yearCreated": "1970",
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "updatedAt": "2026-05-22T21:35:15.240Z",
+    "yearFounded": 1970
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "yearFounded": 1600,
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-22T21:35:15.243Z"
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "yearsFounded": "1980",
+    "updatedAt": "2026-05-22T21:35:15.247Z",
+    "yearFounded": 1980
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "yearFounded": 1970,
+    "yearCreated": "1970",
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-22T21:35:15.251Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "yearFounded": 1600,
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1,
+    "updatedAt": "2026-05-22T21:35:15.255Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brandName": "Generic Cotton Pizza",
+    "yearFounded": 1600,
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1,
+    "brand": "",
+    "updatedAt": "2026-05-22T21:35:15.259Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brandName": "Corkery Inc",
+    "yearFounded": 1935,
+    "numberOfLocations": 9200,
+    "hqAddress": "DuBuqueburgh",
+    "brand": {},
+    "headquarters": "DuBuqueburgh",
+    "updatedAt": "2026-05-22T21:35:15.262Z"
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "yearFounded": 1600,
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "brand": {
+      "name": "Licensed Concrete Tuna"
+    },
+    "brandName": "Licensed Concrete Tuna",
+    "updatedAt": "2026-05-22T21:35:15.266Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf14b",
+    "brandName": "Towne - Batz",
+    "yearFounded": 1989,
+    "headquarters": "East Kennedi",
+    "numberOfLocations": 833,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.016Z",
+    "updatedAt": "2026-05-22T21:35:43.016Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf14c",
+    "brandName": "Smith - Nolan",
+    "yearFounded": 1600,
+    "headquarters": "Damonland",
+    "numberOfLocations": 275,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf14d",
+    "brandName": "Anderson - MacGyver",
+    "yearFounded": 2026,
+    "headquarters": "Port Kamillefield",
+    "numberOfLocations": 6,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf14e",
+    "brandName": "Grant Inc",
+    "yearFounded": 1603,
+    "headquarters": "Colton",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf14f",
+    "brandName": "Braun, Murphy and Zieme",
+    "yearFounded": 1918,
+    "headquarters": "Kendall",
+    "numberOfLocations": 50000,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf150",
+    "brandName": "The International Corporation of Advanced Global Restaurant and Food Service Management Solutions",
+    "yearFounded": 1724,
+    "headquarters": "East Madilynview",
+    "numberOfLocations": 72,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf151",
+    "brandName": "O'Brien, Ward & Associates",
+    "yearFounded": 1958,
+    "headquarters": "Travisshire",
+    "numberOfLocations": 162,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf152",
+    "brandName": "Schumm - Dicki",
+    "yearFounded": 1847,
+    "headquarters": "São Paulo",
+    "numberOfLocations": 157,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf153",
+    "brandName": "Walsh, Brown and Kunze",
+    "yearFounded": 1642,
+    "headquarters": "Cypress",
+    "numberOfLocations": 17,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  },
+  {
+    "_id": "6a10cc2f6b46b9eda1abf154",
+    "brandName": "Murazik Inc",
+    "yearFounded": 1600,
+    "headquarters": "Wardstad",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-22T21:35:43.018Z",
+    "updatedAt": "2026-05-22T21:35:43.018Z"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "brand-transform",
+  "version": "1.0.0",
+  "description": "Brand data transformation and seeding",
+  "scripts": {
+    "transform": "ts-node src/transform.ts",
+    "seed": "ts-node src/seed.ts",
+    "export": "ts-node src/export.ts"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "mongoose": "^8.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
